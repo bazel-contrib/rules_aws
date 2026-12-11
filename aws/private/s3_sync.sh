@@ -114,10 +114,10 @@ s3_cp() {
         api_bucket=$(echo "${dst}" | cut -d'/' -f3)
         api_key=$(echo "${dst}" | cut -d'/' -f4-)
         if [[ "${dry_run}" == "false" ]]; then
-            "$aws" s3api put-object-tagging --bucket "${api_bucket}" --key "${api_key}" --tagging "${aws_tags}"
+            "$aws" s3api put-object-tagging --bucket "${api_bucket}" --key "${api_key}" --tagging "${aws_tags} --no-cli-pager"
         else
             warn "[DRY RUN] Would apply tags to ${dst}"
-            warn "[DRY RUN] Command: $aws s3api put-object-tagging --bucket ${api_bucket} --key ${api_key} --tagging ${aws_tags}"
+            warn "[DRY RUN] Command: $aws s3api put-object-tagging --bucket ${api_bucket} --key ${api_key} --tagging ${aws_tags} --no-cli-pager"
         fi
     fi
 
