@@ -15,7 +15,7 @@ bazel_dep(name = "bazel_lib", version = "3.0.0")
 # rules_oci has migrated to bazel_lib.
 bazel_dep(name = "aspect_bazel_lib", version = "2.21.1")
 bazel_dep(name = "bazel_skylib", version = "1.5.0")
-bazel_dep(name = "jq.bzl", version = "0.4.0")
+bazel_dep(name = "jq.bzl", version = "0.8.0")
 bazel_dep(name = "platforms", version = "1.0.0")
 bazel_dep(name = "rules_oci", version = "2.3.0")
 bazel_dep(name = "package_metadata", version = "0.0.10")
